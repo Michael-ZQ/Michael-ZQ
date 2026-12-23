@@ -13,7 +13,7 @@
 
 ### 🚀 Sobre mí
 
-Software Engineer con **más de 7 años** construyendo aplicaciones escalables. Me especializo en **Python, Node.js, Go, TypeScript y React**, con foco en **microservicios y arquitecturas serverless en AWS**, CI/CD y TDD.
+Software Engineer con **más de 7 años** construyendo aplicaciones escalables. Me especializo en **Python, Node.js, TypeScript y React**, con foco en **microservicios y arquitecturas serverless en AWS**, CI/CD y TDD.
 
 - 💼 Construyo el backend de pagos de **[EFEX](https://efex.com)**: diseño de sistemas y servicios de alta disponibilidad para flujos de pago.
 - 🏗️ Tomo decisiones de arquitectura enfocadas en escalabilidad, confiabilidad y tolerancia a fallos.
@@ -46,7 +46,7 @@ Software Engineer con **más de 7 años** construyendo aplicaciones escalables. 
 ### 🧰 Tecnologías
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,go,nodejs,ts,js,react,nextjs,vue,express,java,php,laravel,postgres,mongodb,docker,aws,githubactions,git&perline=10" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=python,django,nodejs,ts,js,react,nextjs,vue,express,java,php,laravel,postgres,mongodb,docker,aws,githubactions,git&perline=10" alt="Tecnologías" />
 </p>
 
 ### 📌 Proyectos personales
