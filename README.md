@@ -24,7 +24,8 @@ Software Engineer con **más de 7 años** construyendo aplicaciones escalables. 
 
 | Periodo | Rol | Empresa |
 | --- | --- | --- |
-| 2023 – hoy | Senior Software Engineer (título interno: Staff Engineer). Parte de ese tiempo fui líder técnico y elegí volver a lo técnico | EFEX |
+| 2025 – hoy | Senior Software Engineer II (título interno: Staff Engineer). Lideré un equipo parte de ese tiempo y elegí volver a lo técnico | EFEX |
+| 2023 – 2025 | Senior Software Engineer | EFEX |
 | 2022 – 2023 | Software Engineer | Kushki |
 | 2021 – 2022 | Software Engineer | Coop. de Ahorro y Crédito Gualaquiza |
 | 2019 – 2021 | Software Engineer | Teedii |
@@ -36,8 +37,8 @@ Software Engineer con **más de 7 años** construyendo aplicaciones escalables. 
 - 🎓 Tecnólogo en Desarrollo de Software — Instituto Superior Tecnológico Amazónico
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AWS_Certified_Developer-Associate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Developer - Associate" />
-  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/AWS_Certified_Developer_Associate-2023--2026-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Developer - Associate, 2023 a 2026" />
+  <img src="https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner-2022--2026-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner, 2022 a 2026" />
   <img src="https://img.shields.io/badge/MongoDB-M220JS-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="M220JS: MongoDB for JavaScript Developers" />
   <img src="https://img.shields.io/badge/Scrum-SFPC-0B6EFD?style=flat-square&logo=scrumalliance&logoColor=white" alt="Scrum Foundation Professional Certificate" />
   <img src="https://img.shields.io/badge/Big_Data-Professional_Certificate-6F42C1?style=flat-square" alt="Big Data Professional Certificate" />
