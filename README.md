@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Michael Zaquinaula 👋</h1>
 <p align="center">
-  Senior Software Engineer II · Technical Lead en <b>EFEX</b><br>
+  Senior Software Engineer en <b>EFEX</b><br>
   Backend, pagos y fintech · Ecuador 🇪🇨 · Remoto
 </p>
 
@@ -15,7 +15,7 @@
 
 Software Engineer con **más de 7 años** construyendo aplicaciones escalables. Me especializo en **Python, Node.js, Go, TypeScript y React**, con foco en **microservicios y arquitecturas serverless en AWS**, CI/CD y TDD.
 
-- 💼 Lidero técnicamente el equipo de backend de **[EFEX](https://efex.com)**: diseño de sistemas y servicios de alta disponibilidad para flujos de pago.
+- 💼 Construyo el backend de pagos de **[EFEX](https://efex.com)**: diseño de sistemas y servicios de alta disponibilidad para flujos de pago.
 - 🏗️ Tomo decisiones de arquitectura enfocadas en escalabilidad, confiabilidad y tolerancia a fallos.
 - 🧪 Impulso estándares de ingeniería: testing (TDD, unit + integración), CI/CD y observabilidad.
 - 🤝 Trabajo de cerca con producto para convertir necesidades de negocio en soluciones técnicas escalables.
@@ -24,8 +24,7 @@ Software Engineer con **más de 7 años** construyendo aplicaciones escalables. 
 
 | Periodo | Rol | Empresa |
 | --- | --- | --- |
-| 2025 – hoy | Senior Software Engineer II · Technical Lead | EFEX |
-| 2023 – 2025 | Senior Software Engineer | EFEX |
+| 2023 – hoy | Senior Software Engineer (título interno: Staff Engineer). Parte de ese tiempo fui líder técnico y elegí volver a lo técnico | EFEX |
 | 2022 – 2023 | Software Engineer | Kushki |
 | 2021 – 2022 | Software Engineer | Coop. de Ahorro y Crédito Gualaquiza |
 | 2019 – 2021 | Software Engineer | Teedii |
