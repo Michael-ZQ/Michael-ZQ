@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/michael-z9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://michael-zq.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portafolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+  <a href="https://michaelzq.com"><img src="https://img.shields.io/badge/Portafolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
 </p>
 
 ---
