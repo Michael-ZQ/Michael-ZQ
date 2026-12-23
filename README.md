@@ -54,7 +54,7 @@ Software Engineer con **más de 7 años** construyendo aplicaciones escalables. 
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| [Portfolio](https://github.com/Michael-ZQ/Portfolio) | Mi portafolio personal | Next.js · TypeScript |
+| [michaelzq.com](https://michaelzq.com) | Mi portafolio personal | Astro · TypeScript |
 | [React-TDD](https://github.com/Michael-ZQ/React-TDD) | Práctica de Test Driven Development en React | React · Jest · Testing Library |
 | [autority-api](https://github.com/Michael-ZQ/autority-api) + [autority-client](https://github.com/Michael-ZQ/autority-client) | App de tareas full stack: API REST y cliente web | Express · PostgreSQL · React · TypeScript |
 | [Merchants_Guide_Galaxy](https://github.com/Michael-ZQ/Merchants_Guide_Galaxy) | Intérprete de números romanos intergalácticos (kata clásico) | Python |
